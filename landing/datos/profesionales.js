@@ -14,7 +14,7 @@
 //   → Guía paso a paso:
 //     https://chiaradigi2.atlassian.net/wiki/spaces/Zeus/pages/98312
 //
-// Generado el 2026-12-01.
+// Generado el 2026-12-02.
 // ============================================================================
 window.ZEUS_PROFESIONALES = [
   {
@@ -376,6 +376,16 @@ window.ZEUS_PROFESIONALES = [
       "Electricidad en comercios"
     ],
     "foto": "fotos/recaPRFYJXEm6zxJD.jpg"
+  },
+  {
+    "id": "recvGUm9OVMpSr7np",
+    "nombre": "Violeta",
+    "rubros": [
+      "limpieza_particular"
+    ],
+    "frase": "2 años de experiencia. Trabaja en zona norte, el centro y Microcentro y Recoleta.",
+    "detalles": [],
+    "foto": "fotos/recvGUm9OVMpSr7np.jpg"
   },
   {
     "id": "recGIowXo0iuxlM2Z",
