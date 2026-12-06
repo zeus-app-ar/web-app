@@ -14,7 +14,7 @@
 //   → Guía paso a paso:
 //     https://chiaradigi2.atlassian.net/wiki/spaces/Zeus/pages/98312
 //
-// Generado el 2026-12-05.
+// Generado el 2026-12-06.
 // ============================================================================
 window.ZEUS_PROFESIONALES = [
   {
@@ -180,7 +180,12 @@ window.ZEUS_PROFESIONALES = [
       "Limpieza de vidrios y ventanas",
       "Planchado"
     ],
-    "foto": "fotos/recyaba5QZRoXrgac.jpg"
+    "foto": "fotos/recyaba5QZRoXrgac.jpg",
+    "resenas": {
+      "promedio": 5.0,
+      "cantidad": 1,
+      "publicas": []
+    }
   },
   {
     "id": "reczkMwivWNRsZuaQ",
@@ -307,6 +312,12 @@ window.ZEUS_PROFESIONALES = [
         {
           "nombre": "Cliente de Zeus",
           "puntaje": 5,
+          "texto": "Muy bien. Muy atento y resolutivo. Amable.",
+          "fecha": "2026-12"
+        },
+        {
+          "nombre": "Cliente de Zeus",
+          "puntaje": 5,
           "texto": "Un trato muy cordial y amable y un trabajo impecable.",
           "fecha": "2026-11"
         }
@@ -403,7 +414,12 @@ window.ZEUS_PROFESIONALES = [
     ],
     "frase": "2 años de experiencia. Trabaja en zona norte, el centro y Microcentro y Recoleta.",
     "detalles": [],
-    "foto": "fotos/recvGUm9OVMpSr7np.jpg"
+    "foto": "fotos/recvGUm9OVMpSr7np.jpg",
+    "resenas": {
+      "promedio": 5.0,
+      "cantidad": 1,
+      "publicas": []
+    }
   },
   {
     "id": "recGIowXo0iuxlM2Z",
