@@ -14,7 +14,7 @@
 //   → Guía paso a paso:
 //     https://chiaradigi2.atlassian.net/wiki/spaces/Zeus/pages/98312
 //
-// Generado el 2026-12-13.
+// Generado el 2026-12-14.
 // ============================================================================
 window.ZEUS_PROFESIONALES = [
   {
@@ -417,12 +417,18 @@ window.ZEUS_PROFESIONALES = [
     "foto": "fotos/recvGUm9OVMpSr7np.jpg",
     "resenas": {
       "promedio": 5.0,
-      "cantidad": 2,
+      "cantidad": 3,
       "publicas": [
         {
           "nombre": "Cliente de Zeus",
           "puntaje": 5,
           "texto": "Todo super! Una genia gracias",
+          "fecha": "2026-12"
+        },
+        {
+          "nombre": "Cliente de Zeus",
+          "puntaje": 5,
+          "texto": "Todo perfecto. Limpió muy bien mi cocina. Los azulejos estaban muy mal y quedaron muy bien.",
           "fecha": "2026-12"
         }
       ]
