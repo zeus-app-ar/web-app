@@ -14,7 +14,7 @@
 //   → Guía paso a paso:
 //     https://chiaradigi2.atlassian.net/wiki/spaces/Zeus/pages/98312
 //
-// Generado el 2026-12-14.
+// Generado el 2026-12-15.
 // ============================================================================
 window.ZEUS_PROFESIONALES = [
   {
@@ -145,6 +145,16 @@ window.ZEUS_PROFESIONALES = [
     }
   },
   {
+    "id": "recAUeXYbu5fkCQFT",
+    "nombre": "Elida C.",
+    "rubros": [
+      "limpieza_particular"
+    ],
+    "frase": "Trabaja en toda CABA.",
+    "detalles": [],
+    "foto": "fotos/recAUeXYbu5fkCQFT.jpg"
+  },
+  {
     "id": "rec8TalC3dUqnHTfi",
     "nombre": "Gaston F.",
     "rubros": [
@@ -184,7 +194,14 @@ window.ZEUS_PROFESIONALES = [
     "resenas": {
       "promedio": 5.0,
       "cantidad": 1,
-      "publicas": []
+      "publicas": [
+        {
+          "nombre": "Cliente de Zeus",
+          "puntaje": 5,
+          "texto": "¡Una genia Inés! Muy buena ordenando, dejó todo impecable y organizado de una manera que no habría imaginado. ¡Excelente!",
+          "fecha": "2026-12"
+        }
+      ]
     }
   },
   {
