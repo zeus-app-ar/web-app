@@ -14,7 +14,7 @@
 //   → Guía paso a paso:
 //     https://chiaradigi2.atlassian.net/wiki/spaces/Zeus/pages/98312
 //
-// Generado el 2026-12-16.
+// Generado el 2026-12-17.
 // ============================================================================
 window.ZEUS_PROFESIONALES = [
   {
@@ -174,7 +174,12 @@ window.ZEUS_PROFESIONALES = [
       "Calefones y termotanques",
       "Instalación de piletas"
     ],
-    "foto": "fotos/rec8TalC3dUqnHTfi.jpg"
+    "foto": "fotos/rec8TalC3dUqnHTfi.jpg",
+    "resenas": {
+      "promedio": 5.0,
+      "cantidad": 1,
+      "publicas": []
+    }
   },
   {
     "id": "recyaba5QZRoXrgac",
@@ -434,7 +439,7 @@ window.ZEUS_PROFESIONALES = [
     "foto": "fotos/recvGUm9OVMpSr7np.jpg",
     "resenas": {
       "promedio": 5.0,
-      "cantidad": 3,
+      "cantidad": 4,
       "publicas": [
         {
           "nombre": "Cliente de Zeus",
