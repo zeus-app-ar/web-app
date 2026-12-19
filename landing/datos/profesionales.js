@@ -14,7 +14,7 @@
 //   → Guía paso a paso:
 //     https://chiaradigi2.atlassian.net/wiki/spaces/Zeus/pages/98312
 //
-// Generado el 2026-12-18.
+// Generado el 2026-12-19.
 // ============================================================================
 window.ZEUS_PROFESIONALES = [
   {
@@ -439,12 +439,18 @@ window.ZEUS_PROFESIONALES = [
     "foto": "fotos/recvGUm9OVMpSr7np.jpg",
     "resenas": {
       "promedio": 5.0,
-      "cantidad": 5,
+      "cantidad": 6,
       "publicas": [
         {
           "nombre": "Cliente de Zeus",
           "puntaje": 5,
           "texto": "",
+          "fecha": "2026-12"
+        },
+        {
+          "nombre": "Cliente de Zeus",
+          "puntaje": 5,
+          "texto": "¡Excelente!",
           "fecha": "2026-12"
         },
         {
