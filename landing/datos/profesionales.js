@@ -14,7 +14,7 @@
 //   → Guía paso a paso:
 //     https://chiaradigi2.atlassian.net/wiki/spaces/Zeus/pages/98312
 //
-// Generado el 2026-12-21.
+// Generado el 2026-12-22.
 // ============================================================================
 window.ZEUS_PROFESIONALES = [
   {
@@ -208,6 +208,22 @@ window.ZEUS_PROFESIONALES = [
         }
       ]
     }
+  },
+  {
+    "id": "reczgjDfu11q6c7B4",
+    "nombre": "Laura C.",
+    "rubros": [
+      "limpieza_particular"
+    ],
+    "frase": "Limpieza de casas, oficinas, vidrios y post-obra. Trabaja en toda CABA.",
+    "detalles": [
+      "Limpieza de casas y departamentos",
+      "Limpieza de oficinas",
+      "Limpieza post-obra",
+      "Limpieza de vidrios y ventanas",
+      "Planchado"
+    ],
+    "foto": "fotos/reczgjDfu11q6c7B4.jpg"
   },
   {
     "id": "reczkMwivWNRsZuaQ",
@@ -429,6 +445,30 @@ window.ZEUS_PROFESIONALES = [
     "foto": "fotos/recaPRFYJXEm6zxJD.jpg"
   },
   {
+    "id": "recfmTAX9t82eS2Ex",
+    "nombre": "Verónica A.",
+    "rubros": [
+      "limpieza_particular"
+    ],
+    "frase": "2 años de experiencia. Trabaja en toda CABA.",
+    "detalles": [
+      "Planchado"
+    ],
+    "foto": "fotos/recfmTAX9t82eS2Ex.jpg"
+  },
+  {
+    "id": "recFInsaDsUgDRDSc",
+    "nombre": "Verónica S.",
+    "rubros": [
+      "limpieza_particular"
+    ],
+    "frase": "15 años de experiencia. Trabaja en toda CABA.",
+    "detalles": [
+      "Planchado"
+    ],
+    "foto": "fotos/recFInsaDsUgDRDSc.jpg"
+  },
+  {
     "id": "recvGUm9OVMpSr7np",
     "nombre": "Violeta",
     "rubros": [
@@ -478,22 +518,6 @@ window.ZEUS_PROFESIONALES = [
     "detalles": [
       "Limpieza de casas y departamentos",
       "Limpieza post-obra"
-    ],
-    "foto": null
-  },
-  {
-    "id": "reczgjDfu11q6c7B4",
-    "nombre": "Laura C.",
-    "rubros": [
-      "limpieza_particular"
-    ],
-    "frase": "Limpieza de casas, oficinas, vidrios y post-obra. Trabaja en toda CABA.",
-    "detalles": [
-      "Limpieza de casas y departamentos",
-      "Limpieza de oficinas",
-      "Limpieza post-obra",
-      "Limpieza de vidrios y ventanas",
-      "Planchado"
     ],
     "foto": null
   },
